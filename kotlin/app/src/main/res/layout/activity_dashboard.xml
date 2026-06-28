@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    android:orientation="vertical"-->
+<!--    android:background="#F1F5F9"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent">-->
+
+<!--    &lt;!&ndash; HEADER &ndash;&gt;-->
+<!--    <LinearLayout-->
+<!--        android:padding="16dp"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:gravity="center_vertical"-->
+<!--        android:background="#2563EB"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content">-->
+
+<!--        &lt;!&ndash; Profile Image &ndash;&gt;-->
+<!--        <ImageView-->
+<!--            android:id="@+id/imgProfile"-->
+<!--            android:layout_width="40dp"-->
+<!--            android:layout_height="40dp"-->
+<!--            android:scaleType="centerInside"-->
+<!--            android:src="@drawable/ic_profile"-->
+<!--            android:padding="4dp"-->
+<!--            app:tint="@android:color/white" />-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/tvUsername"-->
+<!--            android:text="Hi Student"-->
+<!--            android:textStyle="bold"-->
+<!--            android:textSize="16sp"-->
+<!--            android:textColor="#FFFFFF"-->
+<!--            android:layout_marginStart="10dp"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:layout_height="wrap_content"/>-->
+
+<!--        &lt;!&ndash; Notification Icon &ndash;&gt;-->
+<!--        <ImageView-->
+<!--            android:id="@+id/btnNotification"-->
+<!--            android:layout_width="21dp"-->
+<!--            android:layout_height="28dp"-->
+<!--            android:src="@drawable/notification"-->
+<!--            android:clickable="true"-->
+<!--            android:focusable="true"-->
+<!--            android:background="?attr/selectableItemBackgroundBorderless"/>-->
+
+<!--    </LinearLayout>-->
+
+<!--    <TextView-->
+<!--        android:text="Penalty Records"-->
+<!--        android:textStyle="bold"-->
+<!--        android:textSize="20sp"-->
+<!--        android:textColor="#1E293B"-->
+<!--        android:paddingStart="16dp"-->
+<!--        android:paddingTop="12dp"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"/>-->
+
+<!--    &lt;!&ndash; SEARCH + FILTER &ndash;&gt;-->
+<!--    <LinearLayout-->
+<!--        android:padding="12dp"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content">-->
+
+<!--        <EditText-->
+<!--            android:id="@+id/etSearch"-->
+<!--            android:hint="Search incident"-->
+<!--            android:layout_weight="1"-->
+<!--            android:background="@drawable/bg_search"-->
+<!--            android:padding="12dp"-->
+<!--            android:textColor="#000000"-->
+<!--            android:textColorHint="#64748B"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="48dp"/>-->
+
+<!--        <ImageView-->
+<!--            android:id="@+id/btnFilter"-->
+<!--            android:layout_width="48dp"-->
+<!--            android:layout_height="48dp"-->
+<!--            android:src="@drawable/ic_filter"-->
+<!--            android:padding="10dp"-->
+<!--            android:clickable="true"-->
+<!--            android:focusable="true"-->
+<!--            android:background="?attr/selectableItemBackgroundBorderless"-->
+<!--            app:tint="#2563EB" />-->
+<!--    </LinearLayout>-->
+
+<!--    &lt;!&ndash; LIST &ndash;&gt;-->
+<!--    <androidx.recyclerview.widget.RecyclerView-->
+<!--        android:id="@+id/rvPenalty"-->
+<!--        android:paddingStart="8dp"-->
+<!--        android:paddingEnd="8dp"-->
+<!--        android:clipToPadding="false"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="0dp"/>-->
+
+<!--    &lt;!&ndash; BOTTOM NAV &ndash;&gt;-->
+<!--    <com.google.android.material.bottomnavigation.BottomNavigationView-->
+<!--        android:id="@+id/bottomNav"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@android:color/white"-->
+
+<!--        app:itemIconTint="@null"-->
+
+<!--        app:itemTextColor="@color/black"-->
+<!--        app:labelVisibilityMode="labeled"-->
+<!--        app:menu="@menu/bottom_menu" />-->
+<!--</LinearLayout>-->
+
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#F1F5F9"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:padding="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#2563EB"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_profile"
+            android:padding="4dp"
+            app:tint="@android:color/white" />
+
+        <TextView
+            android:id="@+id/tvUsername"
+            android:text="Hi Student"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="10dp"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+
+        <ImageView
+            android:id="@+id/btnNotification"
+            android:layout_width="22dp"
+            android:layout_height="28dp"
+            android:src="@drawable/notification"
+            android:clickable="true"
+            android:focusable="true"
+            app:tint="#FFFFFF"/>
+    </LinearLayout>
+
+    <!-- TITLE -->
+    <TextView
+        android:text="Notification For Student"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="#1E293B"
+        android:padding="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- SEARCH + FILTER -->
+    <LinearLayout
+        android:padding="12dp"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:hint="Search incident"
+            android:layout_weight="1"
+            android:background="@drawable/bg_search"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#64748B"
+            android:layout_width="0dp"
+            android:layout_height="48dp"/>
+
+        <ImageView
+            android:id="@+id/btnFilter"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/notification"
+            android:padding="10dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="#2563EB"/>
+    </LinearLayout>
+
+    <!-- LIST -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPenalty"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- BOTTOM NAV -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:itemIconTint="@null"
+        app:itemTextColor="@color/black"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_menu"/>
+
+</LinearLayout>

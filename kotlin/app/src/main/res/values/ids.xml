@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="menu_penalty" type="id" />
+    <item name="menu_password" type="id" />
+    <item name="recyclerDetections" type="id" />
+    <item name="cbItem" type="id" />
+</resources>

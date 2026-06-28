@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- STUDENT NAME -->
+    <EditText
+        android:id="@+id/etStudentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Student Name" />
+
+    <EditText
+        android:id="@+id/etSemester"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Semester"
+        android:padding="12dp"
+        android:background="@drawable/edit_bg"
+        android:textColor="#000000"/>
+
+    <EditText
+        android:id="@+id/etLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Location"
+        android:padding="12dp"
+        android:background="@drawable/edit_bg"
+        android:textColor="#000000"/>
+
+    <EditText
+        android:id="@+id/etAccuracy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Accuracy (Optional)"
+        android:padding="12dp"
+        android:background="@drawable/edit_bg"
+        android:textColor="#000000"/>
+
+    <!-- ARID NUMBER -->
+    <EditText
+        android:id="@+id/etAridNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ARID Number"
+        android:layout_marginTop="10dp" />
+
+    <!-- SECTION -->
+    <EditText
+        android:id="@+id/etSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Section"
+        android:layout_marginTop="10dp" />
+
+    <!-- SAVE BUTTON -->
+    <Button
+        android:id="@+id/btnSaveDetection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

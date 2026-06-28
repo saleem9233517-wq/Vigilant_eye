@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="18dp"
+    android:background="#F5F6FA">
+
+    <!-- TITLE -->
+    <TextView
+        android:id="@+id/tvIncidentTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Pending Penalties"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:textColor="#111827"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- SUB TITLE -->
+    <TextView
+        android:id="@+id/tvIncidentLocation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Select students to update or resolve penalties"
+        android:textSize="14sp"
+        android:textColor="#6B7280"
+        android:layout_marginTop="6dp"
+        app:layout_constraintTop_toBottomOf="@id/tvIncidentTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- LIST -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPersons"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvIncidentLocation"
+        app:layout_constraintBottom_toTopOf="@id/etPenaltyInput"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- SINGLE INPUT (FINE + MESSAGE) -->
+    <EditText
+        android:id="@+id/etPenaltyInput"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:hint="Enter penalty message + fine (e.g. Fighting 500)"
+        android:inputType="text"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginTop="10dp"
+        app:layout_constraintBottom_toTopOf="@id/btnUpdate"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- UPDATE -->
+    <Button
+        android:id="@+id/btnUpdate"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Update Penalty"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="10dp"
+        app:layout_constraintBottom_toTopOf="@id/btnResolve"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- RESOLVE -->
+    <Button
+        android:id="@+id/btnResolve"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Resolve Cases"
+        android:backgroundTint="#2196F3"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="10dp"
+        app:layout_constraintBottom_toTopOf="@id/btnCancel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- CANCEL -->
+    <Button
+        android:id="@+id/btnCancel"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Cancel"
+        android:backgroundTint="#E0E0E0"
+        android:textColor="#111827"
+        android:layout_marginTop="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- LOADING -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

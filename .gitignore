@@ -1,0 +1,74 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor files
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+.env.*
+*.env
+secrets.json
+config.local.*
+*.pem
+*.key
+*.crt
+
+# Machine learning / model assets
+*.pt
+*.pth
+*.pyth
+*.onnx
+*.bin
+*.h5
+*.weights
+*.safetensors
+*.joblib
+*.pickle
+
+# Local runtime data and uploads
+uploads/
+runs/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.bak
+*.tmp
+
+# Android / Kotlin build artifacts
+.gradle/
+build/
+captures/
+.externalNativeBuild
+.cxx
+/local.properties
+**/local.properties
+
+# Project-specific generated/local folders
+Api/Vigilant_eye/uploads/
+Api/Vigilant_eye/runs/
+Api/Vigilant_eye/faces/
+Api/Vigilant_eye/__pycache__/
+Api/Vigilant_eye/.pytest_cache/
+Api/Vigilant_eye/.venv/

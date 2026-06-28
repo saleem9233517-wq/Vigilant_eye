@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.fyp">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FYP"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".activity.Parent"
+            android:exported="false" />
+        <activity
+            android:name=".activity.parent"
+            android:exported="false" />
+        <activity
+            android:name=".activity.Restricted"
+            android:exported="false" />
+        <activity
+            android:name=".activity.DC_notification"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+        <activity
+            android:name=".activity.VideoPlayer"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+        <activity
+            android:name=".activity.ResolvedCases"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+        <activity
+            android:name=".activity.WrongDetection"
+            android:exported="false" />
+        <activity
+            android:name=".activity.wrongDetection"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+        <activity
+            android:name=".activity.AddFine"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".activity.LiveFeedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.AlertActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.HandleFineActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.NotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.NotificationDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.AdminDashboardActivity"
+            android:exported="false" />
+        <activity android:name=".activity.DCNotificationActivity" />
+        <activity
+            android:name=".activity.AddAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.RemoveAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.AddDCMemberActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.RemoveDCMemberActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.CameraSettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.AddCameraActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.DeleteCameraActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.DashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.DisciplineDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.GuardDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.VideoAnalysisActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.AlertHandleFineActivity"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+    </application>
+
+</manifest>

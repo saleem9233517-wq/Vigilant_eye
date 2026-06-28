@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    android:background="#F2F2EE">-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="vertical">-->
+
+<!--        &lt;!&ndash; HEADER &ndash;&gt;-->
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="100dp"-->
+<!--            android:background="#1E88E5"-->
+<!--            android:gravity="center">-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Cases by Date Range"-->
+<!--                android:textColor="#FFFFFF"-->
+<!--                android:textSize="20sp"-->
+<!--                android:textStyle="bold"/>-->
+<!--        </LinearLayout>-->
+
+<!--        &lt;!&ndash; INPUT AREA &ndash;&gt;-->
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:padding="16dp">-->
+
+<!--            &lt;!&ndash; ARID &ndash;&gt;-->
+<!--            <EditText-->
+<!--                android:id="@+id/etAridNo"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="55dp"-->
+<!--                android:hint="Enter ARID No"-->
+<!--                android:background="@android:drawable/editbox_background"-->
+<!--                android:padding="12dp"/>-->
+
+<!--            &lt;!&ndash; DATE ROW &ndash;&gt;-->
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="horizontal"-->
+<!--                android:layout_marginTop="10dp">-->
+
+<!--                <EditText-->
+<!--                    android:id="@+id/etFromDate"-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="55dp"-->
+<!--                    android:layout_weight="1"-->
+<!--                    android:hint="From Date"-->
+<!--                    android:focusable="false"-->
+<!--                    android:background="@android:drawable/editbox_background"-->
+<!--                    android:padding="12dp"/>-->
+
+<!--                <Space-->
+<!--                    android:layout_width="10dp"-->
+<!--                    android:layout_height="wrap_content"/>-->
+
+<!--                <EditText-->
+<!--                    android:id="@+id/etToDate"-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="55dp"-->
+<!--                    android:layout_weight="1"-->
+<!--                    android:hint="To Date"-->
+<!--                    android:focusable="false"-->
+<!--                    android:background="@android:drawable/editbox_background"-->
+<!--                    android:padding="12dp"/>-->
+<!--            </LinearLayout>-->
+
+<!--            &lt;!&ndash; BUTTON &ndash;&gt;-->
+<!--            <Button-->
+<!--                android:id="@+id/btnShow"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="55dp"-->
+<!--                android:text="Show"-->
+<!--                android:layout_marginTop="10dp"-->
+<!--                android:backgroundTint="#1E88E5"-->
+<!--                android:textColor="#FFFFFF"/>-->
+
+<!--            &lt;!&ndash; RESULTS &ndash;&gt;-->
+<!--            <LinearLayout-->
+<!--                android:id="@+id/containerLayout"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="vertical"-->
+<!--                android:layout_marginTop="15dp"/>-->
+<!--        </LinearLayout>-->
+
+<!--    </LinearLayout>-->
+
+<!--</ScrollView>-->
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ARID INPUT -->
+        <EditText
+            android:id="@+id/etAridNo"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter ARID"
+            android:padding="10dp" />
+
+        <!-- DATE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etFromDate"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:hint="From Date"
+                android:focusable="false"/>
+
+            <Space
+                android:layout_width="10dp"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/etToDate"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:hint="To Date"
+                android:focusable="false"/>
+        </LinearLayout>
+
+        <!-- SHOW BUTTON -->
+        <Button
+            android:id="@+id/btnShow"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Show"/>
+
+        <!-- RESULTS -->
+        <LinearLayout
+            android:id="@+id/containerLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="10dp"/>
+    </LinearLayout>
+
+</ScrollView>

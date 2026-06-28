@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:tools="http://schemas.android.com/tools"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    android:orientation="vertical"-->
+<!--    android:background="#F5F6FA">-->
+
+<!--    &lt;!&ndash; TITLE &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Alert Section"-->
+<!--        android:textSize="20sp"-->
+<!--        android:textStyle="bold"-->
+<!--        android:padding="16dp"-->
+<!--        android:textColor="#000"/>-->
+
+<!--    &lt;!&ndash; SUB TITLE &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="🚨 Alerts"-->
+<!--        android:textSize="16sp"-->
+<!--        android:textStyle="bold"-->
+<!--        android:paddingStart="16dp"-->
+<!--        android:textColor="#000"-->
+<!--        tools:ignore="RtlSymmetry" />-->
+
+<!--    &lt;!&ndash; TOP BUTTONS &ndash;&gt;-->
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:padding="8dp"-->
+<!--        android:weightSum="3">-->
+
+<!--        &lt;!&ndash; RESTRICTED BUTTON (NEW) &ndash;&gt;-->
+<!--        <Button-->
+<!--            android:id="@+id/btnRestricted"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="40dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:text="Restricted"-->
+<!--            android:backgroundTint="#E91E63"-->
+<!--            android:textColor="#FFF"/>-->
+
+<!--        &lt;!&ndash; SELECT &ndash;&gt;-->
+<!--        <Button-->
+<!--            android:id="@+id/btnSelect"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="40dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:layout_marginStart="8dp"-->
+<!--            android:text="Select"-->
+<!--            android:backgroundTint="#2196F3"-->
+<!--            android:textColor="#FFF"/>-->
+
+<!--        &lt;!&ndash; ADD FINE &ndash;&gt;-->
+<!--        <Button-->
+<!--            android:id="@+id/btnAddFine"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="40dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:layout_marginStart="8dp"-->
+<!--            android:text="Add Fine"-->
+<!--            android:backgroundTint="#4CAF50"-->
+<!--            android:textColor="#FFF"/>-->
+<!--    </LinearLayout>-->
+
+<!--    &lt;!&ndash; INPUT &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/etPenaltyMessage"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Enter Penalty Message"-->
+<!--        android:visibility="gone"-->
+<!--        android:layout_margin="16dp"/>-->
+
+<!--    <Button-->
+<!--        android:id="@+id/btnSubmitPenalty"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Submit"-->
+<!--        android:visibility="gone"-->
+<!--        android:layout_marginStart="16dp"-->
+<!--        android:layout_marginEnd="16dp"-->
+<!--        android:backgroundTint="#FF9800"-->
+<!--        android:textColor="#FFF"/>-->
+
+<!--    &lt;!&ndash; RECYCLER &ndash;&gt;-->
+<!--    <androidx.recyclerview.widget.RecyclerView-->
+<!--        android:id="@+id/recyclerDetections"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="0dp"-->
+<!--        android:layout_weight="1"/>-->
+
+<!--    &lt;!&ndash; BOTTOM BUTTONS &ndash;&gt;-->
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:padding="8dp"-->
+<!--        android:weightSum="2">-->
+
+<!--        <Button-->
+<!--            android:id="@+id/btnWrongDetection"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="40dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:text="Wrong Detect"-->
+<!--            android:backgroundTint="#F44336"-->
+<!--            android:textColor="#FFF"/>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/btnAddDetection"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="40dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:layout_marginStart="8dp"-->
+<!--            android:text="Add Detect"-->
+<!--            android:backgroundTint="#9C27B0"-->
+<!--            android:textColor="#FFF"/>-->
+<!--    </LinearLayout>-->
+
+<!--</LinearLayout>-->
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/activity_alert_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/txtAlertTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Alerts"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#111111"
+        android:paddingBottom="10dp" />
+
+
+<!--    <Button-->
+<!--        android:id="@+id/btnAddStudentPopup"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Add Student"-->
+<!--        android:textColor="#FFFFFF"-->
+<!--        android:backgroundTint="#4CAF50"-->
+<!--        android:layout_marginTop="8dp"/>-->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerDetections"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etPenaltyMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter penalty message"
+        android:visibility="gone"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnSubmitPenalty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:visibility="gone"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:id="@+id/actionButtonsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <Button
+                android:id="@+id/btnSelect"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Select"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnAddFine"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add Fine"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnWrongDetection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Delete Detection"
+                android:layout_marginStart="4dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginTop="6dp">
+
+            <Button
+                android:id="@+id/btnAddDetection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Edit Detection"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnRestricted"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Restricted"
+                android:layout_marginStart="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
